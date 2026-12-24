@@ -1,0 +1,30 @@
+{
+  "$comment": "Endpoints for the bench CLI (scripts/benchmark.ts). Copy to bench.config.json. API keys are read from environment variables named by apiKeyEnv \u2014 never from this file; an endpoint whose variable is unset is skipped. A Hub-shaped modelId (org/name) finds its page by itself; otherwise say which page with catalogModelId. Publishing to a page that does not exist yet creates it when the model is a public Hugging Face repository.",
+  "reps": 3,
+  "rpm": 14,
+  "endpoints": [
+    {
+      "label": "Z.ai",
+      "protocol": "openai",
+      "baseUrl": "https://api.z.ai/api/paas/v4",
+      "modelId": "glm-5.3-flash",
+      "catalogModelId": "zai-org--glm-5.3-flash",
+      "apiKeyEnv": "ZAI_API_KEY"
+    },
+    {
+      "label": "Together AI",
+      "protocol": "openai",
+      "baseUrl": "https://api.together.xyz/v1",
+      "modelId": "zai-org/GLM-5.3-Flash",
+      "apiKeyEnv": "TOGETHER_API_KEY"
+    },
+    {
+      "label": "Swiss AI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/zai-org/GLM-5.3",
+      "catalogModelId": "zai-org--glm-5.3",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Local secrets for `wrangler dev` (never committed). Copy to .dev.vars and fill in.
+#   cp .dev.vars.example .dev.vars
+# In production, `npm run deploy` reads ADA_AI_CLIENT_ID / ADA_AI_CLIENT_SECRET / ADA_AI_CALLBACK from deploy.env
+# (or .dev.vars / process.env) and auto-generates AUTH_SESSION_SECRET if missing.
+
+# Ada AI OAuth 2.0 app credentials (https://docs.ada.ai/docs/oauth-apps).
+ADA_AI_CLIENT_ID=your-ada-ai-client-id
+ADA_AI_CLIENT_SECRET=your-ada-ai-client-secret
+ADA_AI_CALLBACK=https://bench.research.computer/oauth/callback
+
+# Optional overrides for local mock testing (scripts/mock-ada-oauth.mjs):
+# ADA_AI_AUTHORIZE_URL=http://127.0.0.1:7070/oauth/authorize
+# ADA_AI_API_BASE_URL=http://127.0.0.1:7070
+
+# Any random string of at least 32 characters. Signs the session and OAuth state cookies (HS256 JWT).
+#   openssl rand -base64 32
+AUTH_SESSION_SECRET=replace-with-output-of-openssl-rand-base64-32
+
+# ---- user schedules / automations (worker/schedules.ts) ---------------------------------------
+# Required to store the API keys of scheduled endpoints (AES-256-GCM). Generate: openssl rand -base64 32
+# Any dev value of 32+ chars works locally. Production gets its own from `npm run deploy` (set once, never rotated).
+BENCH_ENCRYPTION_KEY="local-dev-only-0000000000000000000000000000"
+# "1" skips the every-15-minutes scheduler tick without removing the Cron Trigger.
+# BENCH_SCHEDULER_DISABLED="1"

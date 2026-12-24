@@ -1,0 +1,44 @@
+{
+  "name": "benchmark",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "npm run db:migrate:local && wrangler dev",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b && tsc -p tsconfig.worker.json && tsc -p tsconfig.cli.json",
+    "lint": "oxlint --format=default .",
+    "preview": "npm run build && npm run db:migrate:local && wrangler dev",
+    "db:migrate:local": "wrangler d1 migrations apply bench-results --local",
+    "db:migrate:remote": "wrangler d1 migrations apply bench-results --remote",
+    "test": "node scripts/test/run.mjs",
+    "test:bundle": "node scripts/test/bundle.mjs",
+    "test:api": "node scripts/test/api.mjs",
+    "test:ui": "node scripts/test/ui.mjs && node scripts/test/ui-run.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "cf:login": "wrangler login",
+    "cf:whoami": "wrangler whoami"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "hono": "^5.0.3",
+    "jose": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261216.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "playwright": "^1.66.0",
+    "tsx": "^4.23.16",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3",
+    "wrangler": "^4.175.0"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "$comment": "Swiss AI (CSCS) · one endpoint per model the platform serves under a public Hugging Face repository · npx tsx scripts/benchmark.ts --config bench.config.json --publish --token-env BENCH_PUBLISH_TOKEN",
+  "reps": 3,
+  "endpoints": [
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/Qwen/Qwen3.8-27B-FP8",
+      "catalogModelId": "qwen--qwen3.8-27b-fp8",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "SwissAI-Research/Qwen/Qwen3.8-27B",
+      "catalogModelId": "qwen--qwen3.8-27b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/Qwen/Qwen3.8-Flash-Next-FP8",
+      "catalogModelId": "qwen--qwen3.8-flash-next-fp8",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "catalogModelId": "deepseek-ai--deepseek-v4.1-flash-1214",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "catalogModelId": "deepseek-ai--deepseek-v4.1-flash-1017",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/zai-org/GLM-5.3",
+      "catalogModelId": "zai-org--glm-5.3",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/zai-org/GLM-5.3-Flash",
+      "catalogModelId": "zai-org--glm-5.3-flash",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/moonshotai/Kimi-K3.1-Pro",
+      "catalogModelId": "moonshotai--kimi-k3.1-pro",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/google/gemma-4-31B-it",
+      "catalogModelId": "google--gemma-4-31b-it",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/swiss-ai/Apertus-v1.5-70B",
+      "catalogModelId": "swiss-ai--apertus-v1.5-70b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "CSCS-Inference/swiss-ai/Apertus-v1.5-8B",
+      "catalogModelId": "swiss-ai--apertus-v1.5-8b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/EPFLiGHT/Apertus-70B-MeditronFO",
+      "catalogModelId": "epflight--apertus-70b-meditronfo",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/OpenMeditron/Meditron3-70B",
+      "catalogModelId": "epflight--meditron3-70b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/OpenMeditron/meditron-CHUV-dpo",
+      "catalogModelId": "openmeditron--meditron-chuv",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/google/medgemma-27b-text-it",
+      "catalogModelId": "google--medgemma-27b-text-it",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/Qwen/Qwen3.5-397B-A17B",
+      "catalogModelId": "qwen--qwen3.5-397b-a17b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/Qwen/Qwen3.6-35B-A3B",
+      "catalogModelId": "qwen--qwen3.6-35b-a3b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/Qwen/Qwen4-35B-A3B",
+      "catalogModelId": "qwen--qwen4-35b-a3b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    },
+    {
+      "label": "SwissAI",
+      "protocol": "openai",
+      "baseUrl": "https://api.swissai.svc.cscs.ch/v1",
+      "modelId": "RCP-AIaaS/openai/gpt-oss-120b",
+      "catalogModelId": "openai--gpt-oss-120b",
+      "apiKeyEnv": "SWISSAI_API_KEY"
+    }
+  ],
+  "rpm": 14
+}
